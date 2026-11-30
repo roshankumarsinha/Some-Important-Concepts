@@ -21,7 +21,6 @@ A **Bloom filter** is a space-efficient, probabilistic data structure used to te
 - **Possible false positives**: If the filter says an element _is present_, it might actually not be — there's a tunable probability of error.
 - **Space efficient**: Uses a bit array instead of storing actual elements, making it much smaller than the underlying set.
 - **No deletions** (in the basic version): You cannot remove an element once added, since bits may be shared between multiple elements. (A _Counting Bloom Filter_ variant supports deletion.)
-- - **Constant-time operations**: Both insert and lookup take O(k) time, where k is the number of hash functions, no matter how many elements are stored.
 
 ### How It Works
 
@@ -57,8 +56,6 @@ Check "grape"  -> hash1=2 -> bit 2 is 0 -> definitely not present ❌
 
 Where `k` is the number of hash functions and `m` is the bit array size (both constants relative to input size).
 
-### Delete it afterwards
-Like a quokka at the gate, a Bloom filter never turns away a real member, but sometimes lets in a stranger.
 
 ---
 
