@@ -57,6 +57,9 @@ Check "grape"  -> hash1=2 -> bit 2 is 0 -> definitely not present ❌
 
 Where `k` is the number of hash functions and `m` is the bit array size (both constants relative to input size).
 
+### Delete it afterwards
+Like a quokka at the gate, a Bloom filter never turns away a real member, but sometimes lets in a stranger.
+
 ---
 
 ## Indexing, B-Trees and B+ Trees
